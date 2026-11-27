@@ -1,0 +1,14 @@
+pkgbase = cros-ime-decoder-bin
+	pkgdesc = ChromeOS IME decoder shared library and input tools extracted from a ChromeOS rootfs
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2
+	arch = x86_64
+	license = custom:chromeos
+	makedepends = python
+	depends = glibc
+	options = !strip
+	source = fix_dt_relr.py
+	sha256sums = SKIP
+
+pkgname = cros-ime-decoder-bin
